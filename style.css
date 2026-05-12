@@ -1,0 +1,46 @@
+.container {
+    max-width: 1008px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.reset {
+    top: 345px;
+    left: 355px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-position: calc(50% - 100px);
+    background-color: transparent;
+    border: none;
+}
+
+.add {
+    top: 380px;
+    left: 440px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    border-radius: 50%;
+    width: 170px;
+    height: 170px;
+    background-color: transparent;
+    border: none;
+}
+
+.text {
+    font-size: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 85px;
+    left: 590px;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <img src="./tasbex12.png" alt="">
+    </div>
+    <button class="reset"></button>
+    <button class="add"></button>
+    <p class="text"></p>
+
+    <script>
+        const elReset = document.querySelector(".reset")
+        const elAdd = document.querySelector(".add")
+        const elText = document.querySelector(".text")
+
+        let counter = 0;
+
+        elAdd.addEventListener("click", function(){
+            counter++
+
+            elText.innerHTML = counter
+        })
+
+        elReset.addEventListener("click", function (){
+            counter= 0;
+            elText.innerHTML = counter
+        })
+
+        elText.innerHTML = counter
+    </script>
+</body>
+</html>
