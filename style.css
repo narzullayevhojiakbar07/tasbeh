@@ -1,14 +1,20 @@
 .container {
+    position: relative;
     max-width: 1008px;
     width: 100%;
     margin: 0 auto;
     padding: 0 20px;
 }
+.tasbeh {
+    width: 250px;
+    position: relative;
+    margin: 0 auto;
+}
 
 .reset {
-    top: 345px;
-    left: 355px;
-    position: absolute;
+    top: -330px;
+    left: 95px;
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -21,19 +27,21 @@
 }
 
 .add {
-    top: 380px;
-    left: 440px;
+    top: 377px;
+    left: 187px;
     position: absolute;
     display: flex;
     align-items: center;
     border-radius: 50%;
-    width: 170px;
-    height: 170px;
+    width: 160px;
+    height: 160px;
     background-color: transparent;
     border: none;
 }
 
 .text {
+    top: 80px;
+    left: 340px;
     font-size: 100px;
     display: flex;
     align-items: center;
@@ -41,6 +49,4 @@
     width: 50px;
     height: 50px;
     position: absolute;
-    top: 85px;
-    left: 590px;
 }
